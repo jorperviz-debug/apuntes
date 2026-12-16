@@ -1,5 +1,5 @@
 # Estado del proyecto
-Última actualización: 2026-11-24 — Mac: MacBook Air de Jorge
+Última actualización: 2026-12-16 — Mac: MacBook Air de Jorge
 
 ## Objetivo general
 Mantener y ampliar la web de apuntes de Física y Química para mis alumnos, pasando poco a poco los PDF de Google Drive al propio proyecto.
@@ -14,7 +14,7 @@ Mantener y ampliar la web de apuntes de Física y Química para mis alumnos, pas
   - Bloque 0: Introducción (formulario y vectores).
   - Bloque 1: Campo gravitatorio — Apuntes, Ejercicios, Boletín PAU para clase, Boletín PAU para casa (+ soluciones),
     Demostraciones.
-  - Bloque 2: Electromagnetismo — Apuntes, Ejercicios y sus Soluciones (PDF del bloque entero: eléctrico, magnético e inducción).
+  - Bloque 2: Electromagnetismo — Apuntes, Ejercicios y sus Soluciones (soluciones actualizadas el 2026-12-16, 67 págs.; PDF del bloque entero: eléctrico, magnético e inducción).
   - Sección «Ejercicios y cuestiones de repaso» oculta de momento.
 - Diseño: portada con un color por curso; páginas de curso con índice lateral, número solo en temas/bloques (00, 01, 02),
   secciones generales en verde y temas/bloques en el color del curso.

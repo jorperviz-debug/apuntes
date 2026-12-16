@@ -95,3 +95,7 @@
 ## 2026-11-24 — MacBook Air de Jorge
 - Hecho: sustituidas las «Demostraciones» del Bloque 1 de 2.º Bach por la versión nueva (sin fecha, errata «la la» corregida, velocidad de satelización corregida y nota «Ojo» en la velocidad de escape desde una órbita). La antigua queda solo en el historial de GitHub.
 - A medias: preparar el segundo Mac.
+
+## 2026-12-16 — MacBook Air de Jorge
+- Hecho: sustituidas las «Soluciones Ejercicios Electromagnetismo» del Bloque 2 de 2.º Bach por la versión actualizada (67 págs., antes 14).
+- A medias: preparar el segundo Mac. iCloud sigue bloqueado para Claude (Jorge copia los PDF a PaginaInstituto).
