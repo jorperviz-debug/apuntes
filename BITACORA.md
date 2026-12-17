@@ -99,3 +99,7 @@
 ## 2026-12-16 — MacBook Air de Jorge
 - Hecho: sustituidas las «Soluciones Ejercicios Electromagnetismo» del Bloque 2 de 2.º Bach por la versión actualizada (67 págs., antes 14).
 - A medias: preparar el segundo Mac. iCloud sigue bloqueado para Claude (Jorge copia los PDF a PaginaInstituto).
+
+## 2026-12-17 — MacBook Air de Jorge
+- Hecho: 2.º ESO, «Recuperación 1.ª evaluación»: sustituida la hoja antigua por «Reinforcement exercises: Units 1 y 2» (8 págs., en inglés). La antigua queda solo en el historial de GitHub.
+- A medias: preparar el segundo Mac.
