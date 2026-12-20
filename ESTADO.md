@@ -8,7 +8,7 @@ Mantener y ampliar la web de apuntes de Física y Química para mis alumnos, pas
 - Web publicada en https://jorperviz-debug.github.io/apuntes/ (repositorio público `jorperviz-debug/apuntes`).
   Las páginas se generan desde `cursos.json` con `build.py`; GitHub las publica solo en cada push a `main`.
 - Cursos: 2.º ESO (3 materiales; recuperación 1.ª ev. = «Reinforcement exercises: Units 1 y 2», 2026-12-17), 3.º ESO (7: Temas 1, 2 y 3 + «Recuperación 1.ª evaluación»), 1.º Bachillerato (próximamente),
-  2.º Bachillerato (15 visibles), FP Básica (la casilla abre directamente su PDF).
+  2.º Bachillerato (16 visibles), FP Básica (la casilla abre directamente su PDF).
 - 2.º Bachillerato, organizado en **bloques** (ya no hay sección general «Apuntes y ejercicios»):
   - «Otros resúmenes y formularios» (recursos externos), arriba y en pequeño.
   - Bloque 0: Introducción (formulario y vectores).
@@ -20,6 +20,8 @@ Mantener y ampliar la web de apuntes de Física y Química para mis alumnos, pas
   secciones generales en verde y temas/bloques en el color del curso.
 
 ## Pendiente
+- Bloque 2: confirmar con Jorge si el «Boletín ejercicios tipo PAU: campo eléctrico» (Colección 1) es para clase o para casa,
+  y ajustar el título.
 - No hay nada oculto pendiente: el 2026-11-18 se activaron las dos soluciones del Bloque 1.
 - Preparar el segundo Mac (descargar la web desde GitHub, instalar `gh` e iniciar sesión).
 - Opcional: Jorge puede dar permiso a Claude para leer iCloud Drive (Ajustes › Privacidad y seguridad) y así no

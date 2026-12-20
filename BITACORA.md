@@ -111,3 +111,7 @@
 ## 2026-12-20 — MacBook Air de Jorge
 - Hecho: 3.º ESO: creados el «Tema 2: La materia: estados, densidad y gases» (ejercicios de repaso, 3 págs.) y el «Tema 3: El átomo» (ejercicios, 2 págs.), antes de la recuperación.
 - A medias: preparar el segundo Mac.
+
+## 2026-12-20 — MacBook Air de Jorge
+- Hecho: 2.º Bach, Bloque 2: añadido el «Boletín ejercicios tipo PAU: campo eléctrico» (Física PAU, Colección 1; 5 págs., con resultados).
+- A medias: confirmar si es boletín de clase o de casa; preparar el segundo Mac.

@@ -134,7 +134,8 @@
           "materiales": [
             { "tipo": "Apuntes", "titulo": "Apuntes Electromagnetismo", "archivo": "apuntes-electromagnetismo.pdf" },
             { "tipo": "Ejercicios", "titulo": "Ejercicios Electromagnetismo", "archivo": "ejercicios-electromagnetismo.pdf" },
-            { "tipo": "Soluciones", "titulo": "Soluciones Ejercicios Electromagnetismo", "archivo": "soluciones-electromagnetismo.pdf" }
+            { "tipo": "Soluciones", "titulo": "Soluciones Ejercicios Electromagnetismo", "archivo": "soluciones-electromagnetismo.pdf" },
+            { "tipo": "Ejercicios", "titulo": "Boletín ejercicios tipo PAU: campo eléctrico", "archivo": "boletin-pau-campo-electrico.pdf" }
           ]
         },
         {
