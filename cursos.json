@@ -55,6 +55,20 @@
           ]
         },
         {
+          "id": "tema-2",
+          "titulo": "Tema 2: La materia: estados, densidad y gases",
+          "materiales": [
+            { "tipo": "Ejercicios", "titulo": "Ejercicios de repaso: densidad, teoría cinético-molecular y gases", "archivo": "ejercicios-repaso-la-materia.pdf" }
+          ]
+        },
+        {
+          "id": "tema-3",
+          "titulo": "Tema 3: El átomo",
+          "materiales": [
+            { "tipo": "Ejercicios", "titulo": "Ejercicios El átomo", "archivo": "ejercicios-el-atomo.pdf" }
+          ]
+        },
+        {
           "id": "recuperacion-1",
           "titulo": "Recuperación 1.ª evaluación",
           "materiales": [

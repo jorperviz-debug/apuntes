@@ -107,3 +107,7 @@
 ## 2026-12-20 — MacBook Air de Jorge
 - Hecho: 3.º ESO: nueva sección «Recuperación 1.ª evaluación» con los ejercicios de recuperación de los temas 1, 2 y 3 (6 págs.).
 - A medias: preparar el segundo Mac.
+
+## 2026-12-20 — MacBook Air de Jorge
+- Hecho: 3.º ESO: creados el «Tema 2: La materia: estados, densidad y gases» (ejercicios de repaso, 3 págs.) y el «Tema 3: El átomo» (ejercicios, 2 págs.), antes de la recuperación.
+- A medias: preparar el segundo Mac.
