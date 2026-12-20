@@ -53,6 +53,13 @@
             { "tipo": "Práctica", "titulo": "Laboratorio: medida de volúmenes con probetas", "archivo": "practica-volumenes-con-probetas.pdf" },
             { "tipo": "Soluciones", "titulo": "Ejercicios y práctica de medida y errores", "archivo": "soluciones-medida-y-errores.pdf" }
           ]
+        },
+        {
+          "id": "recuperacion-1",
+          "titulo": "Recuperación 1.ª evaluación",
+          "materiales": [
+            { "tipo": "Ejercicios", "titulo": "Ejercicios de recuperación: temas 1, 2 y 3", "archivo": "ejercicios-recuperacion-1.pdf" }
+          ]
         }
       ]
     },

@@ -103,3 +103,7 @@
 ## 2026-12-17 — MacBook Air de Jorge
 - Hecho: 2.º ESO, «Recuperación 1.ª evaluación»: sustituida la hoja antigua por «Reinforcement exercises: Units 1 y 2» (8 págs., en inglés). La antigua queda solo en el historial de GitHub.
 - A medias: preparar el segundo Mac.
+
+## 2026-12-20 — MacBook Air de Jorge
+- Hecho: 3.º ESO: nueva sección «Recuperación 1.ª evaluación» con los ejercicios de recuperación de los temas 1, 2 y 3 (6 págs.).
+- A medias: preparar el segundo Mac.

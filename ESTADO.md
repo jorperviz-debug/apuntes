@@ -1,5 +1,5 @@
 # Estado del proyecto
-Última actualización: 2026-12-17 — Mac: MacBook Air de Jorge
+Última actualización: 2026-12-20 — Mac: MacBook Air de Jorge
 
 ## Objetivo general
 Mantener y ampliar la web de apuntes de Física y Química para mis alumnos, pasando poco a poco los PDF de Google Drive al propio proyecto.
@@ -7,7 +7,7 @@ Mantener y ampliar la web de apuntes de Física y Química para mis alumnos, pas
 ## Estado actual
 - Web publicada en https://jorperviz-debug.github.io/apuntes/ (repositorio público `jorperviz-debug/apuntes`).
   Las páginas se generan desde `cursos.json` con `build.py`; GitHub las publica solo en cada push a `main`.
-- Cursos: 2.º ESO (3 materiales; recuperación 1.ª ev. = «Reinforcement exercises: Units 1 y 2», 2026-12-17), 3.º ESO (4, Tema 1), 1.º Bachillerato (próximamente),
+- Cursos: 2.º ESO (3 materiales; recuperación 1.ª ev. = «Reinforcement exercises: Units 1 y 2», 2026-12-17), 3.º ESO (5: Tema 1 + «Recuperación 1.ª evaluación», temas 1-3), 1.º Bachillerato (próximamente),
   2.º Bachillerato (15 visibles), FP Básica (la casilla abre directamente su PDF).
 - 2.º Bachillerato, organizado en **bloques** (ya no hay sección general «Apuntes y ejercicios»):
   - «Otros resúmenes y formularios» (recursos externos), arriba y en pequeño.
