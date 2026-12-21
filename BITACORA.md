@@ -115,3 +115,7 @@
 ## 2026-12-20 — MacBook Air de Jorge
 - Hecho: 2.º Bach, Bloque 2: añadido el «Boletín ejercicios tipo PAU: campo eléctrico» (Física PAU, Colección 1; 5 págs., con resultados).
 - A medias: confirmar si es boletín de clase o de casa; preparar el segundo Mac.
+
+## 2026-12-21 — MacBook Air de Jorge
+- Hecho: 2.º Bach: nuevo apartado «Exámenes» con los 4 exámenes resueltos (gravitación ordinario y subida de nota; campo eléctrico ordinario; gravitación y campo eléctrico subida de nota). Revisado que no llevan datos de alumnos.
+- A medias: confirmar si el boletín PAU de campo eléctrico es de clase o de casa; preparar el segundo Mac.

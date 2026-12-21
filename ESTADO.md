@@ -1,5 +1,5 @@
 # Estado del proyecto
-Última actualización: 2026-12-20 — Mac: MacBook Air de Jorge
+Última actualización: 2026-12-21 — Mac: MacBook Air de Jorge
 
 ## Objetivo general
 Mantener y ampliar la web de apuntes de Física y Química para mis alumnos, pasando poco a poco los PDF de Google Drive al propio proyecto.
@@ -8,13 +8,14 @@ Mantener y ampliar la web de apuntes de Física y Química para mis alumnos, pas
 - Web publicada en https://jorperviz-debug.github.io/apuntes/ (repositorio público `jorperviz-debug/apuntes`).
   Las páginas se generan desde `cursos.json` con `build.py`; GitHub las publica solo en cada push a `main`.
 - Cursos: 2.º ESO (3 materiales; recuperación 1.ª ev. = «Reinforcement exercises: Units 1 y 2», 2026-12-17), 3.º ESO (7: Temas 1, 2 y 3 + «Recuperación 1.ª evaluación»), 1.º Bachillerato (próximamente),
-  2.º Bachillerato (16 visibles), FP Básica (la casilla abre directamente su PDF).
+  2.º Bachillerato (20 visibles), FP Básica (la casilla abre directamente su PDF).
 - 2.º Bachillerato, organizado en **bloques** (ya no hay sección general «Apuntes y ejercicios»):
   - «Otros resúmenes y formularios» (recursos externos), arriba y en pequeño.
   - Bloque 0: Introducción (formulario y vectores).
   - Bloque 1: Campo gravitatorio — Apuntes, Ejercicios, Boletín PAU para clase, Boletín PAU para casa (+ soluciones),
     Demostraciones.
   - Bloque 2: Electromagnetismo — Apuntes, Ejercicios y sus Soluciones (soluciones actualizadas el 2026-12-16, 67 págs.; PDF del bloque entero: eléctrico, magnético e inducción).
+  - «Exámenes» (al final): ordinario y subida de nota de gravitación y de campo eléctrico, con soluciones.
   - Sección «Ejercicios y cuestiones de repaso» oculta de momento.
 - Diseño: portada con un color por curso; páginas de curso con índice lateral, número solo en temas/bloques (00, 01, 02),
   secciones generales en verde y temas/bloques en el color del curso.

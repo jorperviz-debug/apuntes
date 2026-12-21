@@ -139,6 +139,16 @@
           ]
         },
         {
+          "id": "examenes",
+          "titulo": "Exámenes",
+          "materiales": [
+            { "tipo": "Examen", "titulo": "Examen Gravitación · ordinario, con soluciones", "archivo": "examen-gravitacion-ordinario-soluciones.pdf" },
+            { "tipo": "Examen", "titulo": "Examen Campo gravitatorio · subida de nota, con soluciones", "archivo": "examen-gravitacion-subida-nota-soluciones.pdf" },
+            { "tipo": "Examen", "titulo": "Examen Campo eléctrico · ordinario, con soluciones", "archivo": "examen-campo-electrico-ordinario-soluciones.pdf" },
+            { "tipo": "Examen", "titulo": "Examen Gravitación y campo eléctrico · subida de nota, con soluciones", "archivo": "examen-campo-electrico-subida-nota-soluciones.pdf" }
+          ]
+        },
+        {
           "id": "repaso",
           "titulo": "Ejercicios y cuestiones de repaso de toda la asignatura",
           "oculto": true,
